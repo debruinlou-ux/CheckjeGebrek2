@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <path id="topArc" d="M 14,100 A 86,86 0 1,1 186,100"/>
+    <path id="botArc" d="M 20,110 A 80,80 0 0,0 180,110"/>
+  </defs>
+  <circle cx="100" cy="100" r="99" fill="#1A5C35"/>
+  <circle cx="100" cy="100" r="66" fill="white"/>
+  <polyline points="62,102 85,127 139,71" fill="none" stroke="#1A5C35" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <text font-family="'Arial Black','Arial',sans-serif" font-size="18.5" font-weight="900" fill="#4EC96B" letter-spacing="3">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">CHECKJEGEBREK</textPath>
+  </text>
+  <text font-family="'Arial',sans-serif" font-size="12" font-weight="600" fill="#4EC96B" letter-spacing="1.2">
+    <textPath href="#botArc" startOffset="50%" text-anchor="middle">HUURRECHT EXPERTISE</textPath>
+  </text>
+  <circle cx="19" cy="106" r="4.5" fill="#4EC96B"/>
+  <circle cx="181" cy="106" r="4.5" fill="#4EC96B"/>
+</svg>
