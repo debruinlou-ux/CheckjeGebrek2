@@ -1,4 +1,4 @@
-const CACHE = 'checkjegebrek-v4';
+﻿const CACHE = 'checkjegebrek-v4';
 const ASSETS = [
   '/',
   '/index.html',
@@ -6,12 +6,12 @@ const ASSETS = [
   '/beslisboom.html',
   '/generator.html',
   '/contact.html',
-  '/css/styles.css',
-  '/js/main.js',
-  '/js/beslisboom.js',
-  '/js/generator.js',
-  '/img/logo.svg',
-  '/img/logo.png',
+  '/styles.css',
+  '/main.js',
+  '/beslisboom.js',
+  '/generator.js',
+  '/logo.svg',
+  '/logo.png',
   '/manifest.json'
 ];
 
