@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Genereer gratis een juridisch correcte ingebrekestelling, eerste melding of herinnering voor je verhuurder." />
+  <title>Briefgenerator — CheckjeGebrek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg" />
+  <link rel="icon" type="image/png" href="img/logo.png" />
+  <link rel="apple-touch-icon" href="img/logo.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1A5C35" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="CheckjeGebrek" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-brand"><img src="img/logo.svg" alt="" class="navbar-logo" /> CheckjeGebrek</a>
+      <button class="navbar-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
+      <ul class="navbar-nav" id="mainNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="informatie.html">Informatie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="beslisboom.html">Stappenplan</a></li>
+        <li><a href="generator.html" class="btn btn-primary">Brief maken</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>›</span> Briefgenerator</div>
+      <h1>✉️ Briefgenerator</h1>
+      <p>Vul het formulier in en krijg direct een kant-en-klare, juridisch correcte brief.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+
+        <div class="alert alert-info mb-4">
+          <span class="alert-icon">🔒</span>
+          <div><strong>Privacy:</strong> Je gegevens worden nergens opgeslagen en niet verstuurd naar een server. Alles blijft lokaal op jouw apparaat.</div>
+        </div>
+
+        <div class="prep-checklist mb-4">
+          <h4>📋 Zorg dat je dit bij de hand hebt voordat je begint</h4>
+          <ul>
+            <li>Je eigen naam en adresgegevens (postadres en adres huurwoning)</li>
+            <li>Naam en adres van je verhuurder of woningcorporatie (staat op je huurcontract)</li>
+            <li>Een duidelijke omschrijving van het gebrek — wat het is, waar het zit, hoe lang al</li>
+            <li>De datum waarop je het gebrek voor het eerst (schriftelijk) hebt gemeld</li>
+            <li>Eventuele eerdere brieven, e-mails of appjes — noteer de datums</li>
+          </ul>
+        </div>
+
+        <div class="alert alert-warning mb-4">
+          <span class="alert-icon">✉️</span>
+          <div>Een brief sturen is <strong>normaal en juridisch beschermd</strong>. Verhuurders ontvangen regelmatig dit soort brieven. Je relatie verslechtert er niet door — maar de kans op herstel vergroot wél.</div>
+        </div>
+
+        <div class="generator-layout">
+
+          <!-- Formulier -->
+          <div class="generator-form-panel">
+            <form id="generatorForm" autocomplete="off">
+
+              <div class="card mb-3">
+                <div class="card-header">Stap 1 — Kies het type brief</div>
+                <div class="card-body">
+                  <div class="form-group">
+                    <label for="briefType">Type brief</label>
+                    <select id="briefType">
+                      <option value="melding">Eerste melding van gebrek</option>
+                      <option value="herinnering">Herinnering (verhuurder reageert niet)</option>
+                      <option value="ingebrekestelling" selected>Formele ingebrekestelling</option>
+                    </select>
+                  </div>
+                  <p id="termijnInfo" class="text-muted mt-1"></p>
+                </div>
+              </div>
+
+              <div class="card mb-3">
+                <div class="card-header">Stap 2 — Jouw gegevens (huurder)</div>
+                <div class="card-body">
+                  <div class="form-group">
+                    <label for="naamHuurder">Volledige naam <span class="label-hint">(verplicht)</span></label>
+                    <input type="text" id="naamHuurder" placeholder="bijv. Jan de Vries" />
+                  </div>
+                  <div class="form-group">
+                    <label for="adresHuurder">Straat en huisnummer</label>
+                    <input type="text" id="adresHuurder" placeholder="bijv. Studentenlaan 12" />
+                  </div>
+                  <div class="form-row form-row-2">
+                    <div class="form-group">
+                      <label for="postcodeHuurder">Postcode</label>
+                      <input type="text" id="postcodeHuurder" placeholder="1234 AB" />
+                    </div>
+                    <div class="form-group">
+                      <label for="stadHuurder">Stad</label>
+                      <input type="text" id="stadHuurder" placeholder="Amsterdam" />
+                    </div>
+                  </div>
+                  <div class="form-row form-row-2">
+                    <div class="form-group">
+                      <label for="telHuurder">Telefoonnummer <span class="label-hint">(optioneel)</span></label>
+                      <input type="tel" id="telHuurder" placeholder="06-12345678" />
+                    </div>
+                    <div class="form-group">
+                      <label for="emailHuurder">E-mailadres <span class="label-hint">(optioneel)</span></label>
+                      <input type="email" id="emailHuurder" placeholder="jouw@email.nl" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card mb-3">
+                <div class="card-header">Stap 3 — Gegevens verhuurder</div>
+                <div class="card-body">
+                  <div class="alert alert-info mb-3" style="font-size:0.88rem;">
+                    <span class="alert-icon">📄</span>
+                    <div>Controleer in je <strong>huurovereenkomst</strong> welk adres gebruikt moet worden om de verhuurder aan te schrijven. Dat staat vaak expliciet vermeld als "correspondentieadres".</div>
+                  </div>
+                  <div class="form-group">
+                    <label for="naamVerhuurder">Naam verhuurder of organisatie <span class="label-hint">(verplicht)</span></label>
+                    <input type="text" id="naamVerhuurder" placeholder="bijv. P. Janssen of Vastgoed BV" />
+                  </div>
+                  <div class="form-group">
+                    <label for="adresVerhuurder">Straat en huisnummer verhuurder</label>
+                    <input type="text" id="adresVerhuurder" placeholder="bijv. Verhuurderstraat 5" />
+                  </div>
+                  <div class="form-row form-row-2">
+                    <div class="form-group">
+                      <label for="postcodeVerhuurder">Postcode</label>
+                      <input type="text" id="postcodeVerhuurder" placeholder="5678 CD" />
+                    </div>
+                    <div class="form-group">
+                      <label for="stadVerhuurder">Stad</label>
+                      <input type="text" id="stadVerhuurder" placeholder="Utrecht" />
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="adresWoning">Adres huurwoning <span class="label-hint">(als anders dan jouw postadres)</span></label>
+                    <input type="text" id="adresWoning" placeholder="Laat leeg als hetzelfde als jouw adres" />
+                  </div>
+                </div>
+              </div>
+
+              <div class="card mb-3">
+                <div class="card-header">Stap 4 — Het gebrek</div>
+                <div class="card-body">
+                  <div class="form-group">
+                    <label for="gebrekOmschrijving">Omschrijving van het gebrek <span class="label-hint">(verplicht)</span></label>
+                    <textarea id="gebrekOmschrijving" rows="4" placeholder="Beschrijf het gebrek zo concreet mogelijk. bijv.: 'Er is sprake van ernstige schimmelvorming in de slaapkamer, met name op de buitenmuur. Dit is zichtbaar als zwarte vlekken over een oppervlakte van circa 1 m². Het gebrek is aanwezig sinds november 2024.'"></textarea>
+                  </div>
+                  <div class="form-row form-row-2">
+                    <div class="form-group">
+                      <label for="datumBrief">Datum van deze brief</label>
+                      <input type="date" id="datumBrief" />
+                    </div>
+                    <div class="form-group">
+                      <label for="datumEersteMelding">Datum eerste (schriftelijke) melding</label>
+                      <input type="date" id="datumEersteMelding" />
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="termijnWeken">Hersteltermijn in weken</label>
+                    <select id="termijnWeken">
+                      <option value="2">2 weken (spoedeisend)</option>
+                      <option value="4">4 weken</option>
+                      <option value="6" selected>6 weken (standaard)</option>
+                      <option value="8">8 weken</option>
+                    </select>
+                  </div>
+                  <div class="form-group">
+                    <label for="eerdereCorrespondentie">Eerdere correspondentie <span class="label-hint">(optioneel)</span></label>
+                    <input type="text" id="eerdereCorrespondentie" placeholder="bijv. mijn e-mail van 15 januari 2025 en uw reactie van 22 januari 2025" />
+                  </div>
+                  <div class="alert alert-info mt-3" style="font-size:0.88rem;">
+                    <span class="alert-icon">📸</span>
+                    <div><strong>Foto's als bewijs:</strong> Maak foto's of video's van het gebrek met zichtbare datum. Stuur ze als bijlage mee per e-mail en bewaar ze voor je eigen dossier. Foto's zijn je sterkste bewijs in een eventuele procedure.</div>
+                  </div>
+                  <div class="alert alert-info mt-2" style="font-size:0.88rem;">
+                    <span class="alert-icon">🛡️</span>
+                    <div><strong>Rechtsbijstandsverzekering?</strong> Controleer of je een rechtsbijstandsverzekering hebt afgesloten — via je ouders, studentenverzekering of eigen polis. Bij complexe situaties kan een verzekeraar gratis een jurist voor je inschakelen.</div>
+                  </div>
+                </div>
+              </div>
+
+            </form>
+          </div>
+
+          <!-- Preview & acties -->
+          <div>
+            <div class="card mb-3">
+              <div class="card-header">Voorbeeld — zo ziet de brief eruit</div>
+              <div class="card-body" style="padding:0">
+                <div class="letter-preview" id="letterPreview">
+                  <span class="letter-placeholder">Vul het formulier links in om de brief te genereren...</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="preview-actions">
+              <button id="btnPrint" class="btn btn-primary">🖨️ Afdrukken / Opslaan als PDF</button>
+              <button id="btnCopy" class="btn btn-secondary">📋 Kopieer tekst</button>
+            </div>
+
+            <div class="aangetekend-info mt-3">
+              <strong>📮 Verstuur aangetekend</strong>
+              Een ingebrekestelling of herinnering heeft meer juridisch gewicht als je deze aangetekend verstuurt. Ga naar het postkantoor of PostNL-punt en vraag om "aangetekende post". Stuur altijd ook een kopie per e-mail en bewaar het verzendbewijs.
+            </div>
+
+            <div class="alert alert-warning mt-3">
+              <span class="alert-icon">⚠️</span>
+              <div>
+                <strong>Controleer altijd de brief</strong> voordat je hem verstuurt. Pas de tekst aan waar nodig. Voor complexe situaties is advies van het Juridisch Loket (0800-8020) aanbevolen.
+              </div>
+            </div>
+            <div class="alert alert-info mt-2" style="font-size:0.82rem;">
+              <span class="alert-icon">ℹ️</span>
+              <div>
+                <strong>Disclaimer:</strong> CheckjeGebrek is met zorg samengesteld, maar de makers aanvaarden geen aansprakelijkheid voor het gebruik van de gegenereerde brieven of de informatie op deze website. De inhoud is informatief van aard en vormt geen juridisch advies. Bij twijfel: raadpleeg een jurist of het Juridisch Loket (0800-8020).
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><img src="img/logo.svg" alt="" class="footer-logo" /> CheckjeGebrek</div>
+          <p class="footer-desc">Gratis hulp voor huurders in Nederland bij gebreken in hun huurwoning. Geen login, geen opslag van persoonsgegevens.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Navigatie</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="informatie.html">Informatie & rechten</a></li>
+            <li><a href="beslisboom.html">Stappenplan</a></li>
+            <li><a href="generator.html">Briefgenerator</a></li>
+            <li><a href="contact.html">Over ons & Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CheckjeGebrek — Gratis huurrecht voor iedereen in Nederland</p>
+        <p class="footer-disclaimer">CheckjeGebrek is met zorg samengesteld. De makers aanvaarden geen aansprakelijkheid voor het gebruik van de informatie of gegenereerde brieven. Dit is geen juridisch advies — raadpleeg bij twijfel het Juridisch Loket (0800-8020) of een jurist.</p>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Mobiele navigatie">
+    <div class="bottom-nav-inner">
+      <a href="index.html" class="bottom-nav-item">
+        <img src="img/logo.svg" class="bottom-nav-logo" alt="">
+        <span>Home</span>
+      </a>
+      <a href="informatie.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon">📚</span>
+        <span>Info</span>
+      </a>
+      <a href="beslisboom.html" class="bottom-nav-item bottom-nav-primary">
+        <span class="bottom-nav-icon">🌿</span>
+        <span>Stappenplan</span>
+      </a>
+      <a href="generator.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon">✉️</span>
+        <span>Brief</span>
+      </a>
+      <a href="contact.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon">👥</span>
+        <span>Contact</span>
+      </a>
+    </div>
+  </nav>
+  <script src="js/main.js"></script>
+  <script src="js/generator.js"></script>
+</body>
+</html>

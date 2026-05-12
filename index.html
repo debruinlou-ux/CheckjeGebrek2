@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CheckjeGebrek helpt studenten in Nederland bij gebreken in hun huurwoning. Gratis informatie, juridisch stappenplan en briefgenerator voor ingebrekestellingen." />
+  <title>CheckjeGebrek — Jouw rechten als huurder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg" />
+  <link rel="icon" type="image/png" href="img/logo.png" />
+  <link rel="apple-touch-icon" href="img/logo.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1A5C35" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="CheckjeGebrek" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-brand">
+        <img src="img/logo.svg" alt="" class="navbar-logo" />
+        CheckjeGebrek
+      </a>
+      <button class="navbar-toggle" id="navToggle" aria-label="Menu openen" aria-expanded="false">☰</button>
+      <ul class="navbar-nav" id="mainNav">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="informatie.html">Informatie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="beslisboom.html">Stappenplan</a></li>
+        <li><a href="generator.html" class="btn btn-primary">Brief maken</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-badge">🎓 Gratis · Voor studenten in Nederland</div>
+      <h1>Recht op een huis<br>zonder gebreken</h1>
+      <p class="hero-sub">Problemen met je huurwoning? Schimmel, lekkage, kapotte verwarming — dit zijn je rechten als student-huurder. Geen juridische kennis nodig.</p>
+      <div class="hero-actions">
+        <a href="beslisboom.html" class="btn btn-white btn-lg">Wat moet ik doen? →</a>
+        <a href="generator.html" class="btn btn-outline-white btn-lg">Brief genereren</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="inclusie-banner">
+    <span>💡 <strong>Niet-student?</strong> De informatie, het stappenplan en de briefgenerator zijn ook nuttig voor andere huurders in Nederland.</span>
+  </div>
+
+  <!-- Kostenbalk: transparantie over kosten -->
+  <div class="cost-strip">
+    <div class="cost-strip-inner">
+      <div class="cost-item"><span class="cost-item-free">GRATIS</span> Stappenplan gebruiken</div>
+      <div class="cost-item"><span class="cost-item-free">GRATIS</span> Brief opstellen</div>
+      <div class="cost-item"><span class="cost-item-free">GRATIS</span> Juridisch Loket (0800-8020)</div>
+      <div class="cost-item"><span class="cost-item-paid">€25</span> Huurcommissie (alleen sociale huur)</div>
+    </div>
+  </div>
+
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title centered">
+        <div class="section-eyebrow">Drie modules</div>
+        <h2>Alles wat je nodig hebt, op één plek</h2>
+        <p>Van informatie tot een kant-en-klare brief — stap voor stap.</p>
+      </div>
+      <div class="feature-grid">
+        <a href="informatie.html" class="feature-card">
+          <div class="feature-icon blue">📚</div>
+          <h3>Informatie & rechten</h3>
+          <p>Leer wat veelvoorkomende gebreken zijn, wat de wet zegt en hoe het stappenplan eruitziet van melding tot rechtbank.</p>
+          <span class="link-arrow">Lees meer <span>→</span></span>
+        </a>
+        <a href="beslisboom.html" class="feature-card">
+          <div class="feature-icon green">🌿</div>
+          <h3>Juridisch stappenplan</h3>
+          <p>Beantwoord 6 vragen en krijg direct concreet advies — afgestemd op jouw huursoort (sociaal, middenhuur of vrije sector).</p>
+          <span class="link-arrow">Start het stappenplan <span>→</span></span>
+        </a>
+        <a href="generator.html" class="feature-card">
+          <div class="feature-icon orange">✉️</div>
+          <h3>Briefgenerator</h3>
+          <p>Maak in minuten een juridisch correcte ingebrekestelling, eerste melding of herinnering — klaar om te versturen of te printen.</p>
+          <span class="link-arrow">Maak een brief <span>→</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Huursoort uitleg balk -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-title">
+        <div class="section-eyebrow">Belangrijk om te weten</div>
+        <h2>Welk type huur heb jij?</h2>
+        <p class="text-muted">Dit bepaalt welke juridische wegen voor jou openstaan. Kijk in je huurcontract naar de kale huurprijs (zonder servicekosten).</p>
+      </div>
+      <div class="huursoort-grid huursoort-grid-3">
+        <div class="huursoort-card sociaal">
+          <div class="huursoort-card-icon">🏘️</div>
+          <h3>Sociale huur</h3>
+          <div class="huursoort-sub">Kale huurprijs t/m €932,93/maand — of een kamer</div>
+          <ul>
+            <li>✅ Toegang tot de Huurcommissie</li>
+            <li>✅ Huurverlaging bij gebrek</li>
+            <li>✅ Kantonrechter voor herstel</li>
+          </ul>
+        </div>
+        <div class="huursoort-card midden">
+          <div class="huursoort-card-icon">🏢</div>
+          <h3>Middenhuur</h3>
+          <div class="huursoort-sub">Kale huurprijs €932,94–€1.228,07/maand (Wet betaalbare huur)</div>
+          <ul>
+            <li>✅ Beperkte toegang Huurcommissie</li>
+            <li>✅ Ingebrekestelling: mogelijk</li>
+            <li>✅ Kantonrechter: mogelijk</li>
+          </ul>
+        </div>
+        <div class="huursoort-card vrij">
+          <div class="huursoort-card-icon">🏙️</div>
+          <h3>Vrije sector</h3>
+          <div class="huursoort-sub">Kale huurprijs boven €1.228,07/maand</div>
+          <ul>
+            <li>❌ Geen Huurcommissie voor gebreken</li>
+            <li>✅ Ingebrekestelling: wél mogelijk</li>
+            <li>✅ Kantonrechter: wél mogelijk</li>
+            <li>✅ Gemeente (Bouwbesluit): mogelijk</li>
+          </ul>
+        </div>
+      </div>
+      <div class="alert alert-info mt-3">
+        <span class="alert-icon">💡</span>
+        <div>De grenzen worden jaarlijks geïndexeerd. Controleer actuele bedragen via <strong>huurcommissie.nl</strong>. Kamer in een studentenhuis? Dan val je altijd onder sociale huur, ongeacht de huurprijs.</div>
+      </div>
+      <div class="alert alert-warning mt-2">
+        <span class="alert-icon">⚠️</span>
+        <div>Veel studenten huren bij particuliere verhuurders in de <strong>vrije sector of middenhuur</strong>. Je kunt dan niet naar de Huurcommissie — maar je staat niet machteloos. Het stappenplan houdt hier rekening mee.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <div class="section-eyebrow">Stappenplan</div>
+        <h2>Zo ga je te werk</h2>
+      </div>
+      <ul class="steps-list">
+        <li class="step-item">
+          <div class="step-num">1</div>
+          <div class="step-content">
+            <h4>Documenteer het gebrek</h4>
+            <p>Maak foto's of video's met datum. Noteer wanneer je het voor het eerst hebt ontdekt en of er al eerder contact is geweest.</p>
+          </div>
+        </li>
+        <li class="step-item">
+          <div class="step-num">2</div>
+          <div class="step-content">
+            <h4>Meld het schriftelijk bij de verhuurder</h4>
+            <p>Stuur een e-mail of brief met omschrijving van het gebrek en een redelijke hersteltermijn. Mondeling telt niet.</p>
+            <a href="generator.html" class="step-tip">Gebruik onze briefgenerator →</a>
+          </div>
+        </li>
+        <li class="step-item">
+          <div class="step-num">3</div>
+          <div class="step-content">
+            <h4>Wacht de redelijke termijn af (4–6 weken)</h4>
+            <p>De verhuurder heeft recht op een redelijke termijn om het gebrek te verhelpen. Geen reactie? Stuur een herinnering.</p>
+          </div>
+        </li>
+        <li class="step-item">
+          <div class="step-num warn">4</div>
+          <div class="step-content">
+            <h4>Stuur een ingebrekestelling</h4>
+            <p>Als de verhuurder niet reageert of weigert, stuur dan een formele ingebrekestelling per aangetekende post en e-mail.</p>
+            <a href="generator.html" class="step-tip">Genereer een ingebrekestelling →</a>
+          </div>
+        </li>
+        <li class="step-item">
+          <div class="step-num danger">5</div>
+          <div class="step-content">
+            <h4>Vervolgstap op basis van jouw huursoort</h4>
+            <p>Sociale huurder? Dien een klacht in bij de Huurcommissie. Vrije sector? Stap naar de kantonrechter of gemeente. Het stappenplan wijst je de weg.</p>
+            <a href="beslisboom.html" class="step-tip">Gebruik het stappenplan →</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Snel aan de slag -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title centered">
+        <div class="section-eyebrow">Snel aan de slag</div>
+        <h2>Herken jouw situatie</h2>
+        <p>Kies wat het best bij jou past en ga direct naar het juiste onderdeel.</p>
+      </div>
+      <div class="quickstart-grid">
+        <a href="generator.html" class="quickstart-card">
+          <div class="quickstart-card-icon">📝</div>
+          <h4>Ik wil het gebrek nu melden</h4>
+          <p>Verhuurder weet het nog niet, of ik wil mijn melding op papier zetten.</p>
+          <span class="link-arrow">Maak een meldingsbrief <span>→</span></span>
+        </a>
+        <a href="beslisboom.html" class="quickstart-card">
+          <div class="quickstart-card-icon">⏳</div>
+          <h4>Ik heb gemeld, maar er gebeurt niets</h4>
+          <p>De verhuurder reageert niet of doet te weinig. Wat nu?</p>
+          <span class="link-arrow">Gebruik het stappenplan <span>→</span></span>
+        </a>
+        <a href="generator.html" class="quickstart-card">
+          <div class="quickstart-card-icon">⚠️</div>
+          <h4>Ik wil een formele ingebrekestelling</h4>
+          <p>Termijn verstreken, verhuurder weigert — ik wil officieel actie ondernemen.</p>
+          <span class="link-arrow">Genereer direct <span>→</span></span>
+        </a>
+        <a href="informatie.html" class="quickstart-card">
+          <div class="quickstart-card-icon">❓</div>
+          <h4>Ik weet niet wat mijn rechten zijn</h4>
+          <p>Ik wil eerst begrijpen wat ik kan doen voordat ik actie onderneem.</p>
+          <span class="link-arrow">Lees de informatie <span>→</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container text-center">
+      <h2>Weet jij al wat de juiste stap is als student-huurder?</h2>
+      <p class="text-muted mt-1">Gebruik het stappenplan voor persoonlijk advies in minder dan 2 minuten.</p>
+      <div class="mt-3" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="beslisboom.html" class="btn btn-primary btn-lg">Start het stappenplan →</a>
+        <a href="informatie.html" class="btn btn-secondary btn-lg">Lees eerst de informatie</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Liever bellen? -->
+  <div class="phone-cta">
+    <div class="container">
+      <h3>📞 Liever bellen of persoonlijk advies?</h3>
+      <p>Het Juridisch Loket biedt gratis juridisch advies voor alle huurders — ook vrije sector.</p>
+      <a href="tel:08008020" class="phone-number">0800-8020</a>
+      <p style="margin-top:0.6rem;font-size:0.82rem;opacity:0.6;">Gratis · Maandag t/m vrijdag · Ook voor complexe situaties</p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><img src="img/logo.svg" alt="" class="footer-logo" /> CheckjeGebrek</div>
+          <p class="footer-desc">Gratis hulp voor huurders in Nederland bij gebreken in hun huurwoning. Geen login, geen opslag van persoonsgegevens.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Navigatie</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="informatie.html">Informatie & rechten</a></li>
+            <li><a href="beslisboom.html">Stappenplan</a></li>
+            <li><a href="generator.html">Briefgenerator</a></li>
+            <li><a href="contact.html">Over ons & Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CheckjeGebrek — Gratis huurrecht voor iedereen in Nederland</p>
+        <p class="footer-disclaimer">CheckjeGebrek is met zorg samengesteld. De makers aanvaarden geen aansprakelijkheid voor het gebruik van de informatie of gegenereerde brieven. Dit is geen juridisch advies — raadpleeg bij twijfel het Juridisch Loket (0800-8020) of een jurist.</p>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Mobiele navigatie">
+    <div class="bottom-nav-inner">
+      <a href="index.html" class="bottom-nav-item">
+        <img src="img/logo.svg" class="bottom-nav-logo" alt="">
+        <span>Home</span>
+      </a>
+      <a href="informatie.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon">📚</span>
+        <span>Info</span>
+      </a>
+      <a href="beslisboom.html" class="bottom-nav-item bottom-nav-primary">
+        <span class="bottom-nav-icon">🌿</span>
+        <span>Stappenplan</span>
+      </a>
+      <a href="generator.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon">✉️</span>
+        <span>Brief</span>
+      </a>
+      <a href="contact.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon">👥</span>
+        <span>Contact</span>
+      </a>
+    </div>
+  </nav>
+  <script src="js/main.js"></script>
+</body>
+</html>

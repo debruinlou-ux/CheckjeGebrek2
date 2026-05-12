@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactieve beslisboom: ontdek in 6 stappen welke actie jij moet ondernemen bij een gebrek in je huurwoning — afgestemd op jouw huursoort." />
+  <title>Juridisch stappenplan — CheckjeGebrek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg" />
+  <link rel="icon" type="image/png" href="img/logo.png" />
+  <link rel="apple-touch-icon" href="img/logo.png" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1A5C35" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="CheckjeGebrek" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-brand"><img src="img/logo.svg" alt="" class="navbar-logo" /> CheckjeGebrek</a>
+      <button class="navbar-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
+      <ul class="navbar-nav" id="mainNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="informatie.html">Informatie</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="beslisboom.html" class="active">Stappenplan</a></li>
+        <li><a href="generator.html" class="btn btn-primary">Brief maken</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>›</span> Juridisch stappenplan</div>
+      <h1>🌿 Juridisch stappenplan</h1>
+      <p>Beantwoord 6 korte vragen en ontdek welke stap jij nu moet zetten — afgestemd op jouw huursoort (sociaal, middenhuur of vrije sector).</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="beslisboom-wrap">
+
+          <div class="scope-note">
+            <span style="font-size:1.1rem;flex-shrink:0;">⚠️</span>
+            <div>
+              <strong>Let op: deze beslisboom gaat alleen over gebreken aan de woning</strong> — zoals schimmel, lekkage of een kapotte verwarming. Heb je een vraag over je huurcontract, huurprijs, campuscontract of huuropzegging? Bel dan gratis het Juridisch Loket: <strong>0800-8020</strong>.
+            </div>
+          </div>
+
+          <div class="alert alert-info mb-4">
+            <span class="alert-icon">💡</span>
+            <div>De beslisboom geeft persoonlijk advies op basis van jouw situatie. Je antwoorden worden <strong>niet opgeslagen</strong>. De eerste vraag bepaalt welke juridische wegen voor jou openstaan.</div>
+          </div>
+
+          <div id="beslisboom"></div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="phone-cta">
+    <div class="container">
+      <h3>📞 Liever bellen of persoonlijk advies?</h3>
+      <p>Het Juridisch Loket biedt gratis juridisch advies voor alle huurders — ook vrije sector.</p>
+      <a href="tel:08008020" class="phone-number">0800-8020</a>
+      <p style="margin-top:0.6rem;font-size:0.82rem;opacity:0.6;">Gratis · Maandag t/m vrijdag · Ook voor complexe situaties</p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><img src="img/logo.svg" alt="" class="footer-logo" /> CheckjeGebrek</div>
+          <p class="footer-desc">Gratis hulp voor huurders in Nederland bij gebreken in hun huurwoning. Geen login, geen opslag van persoonsgegevens.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Navigatie</h5>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="informatie.html">Informatie & rechten</a></li>
+            <li><a href="beslisboom.html">Stappenplan</a></li>
+            <li><a href="generator.html">Briefgenerator</a></li>
+            <li><a href="contact.html">Over ons & Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CheckjeGebrek — Gratis huurrecht voor iedereen in Nederland</p>
+        <p class="footer-disclaimer">CheckjeGebrek is met zorg samengesteld. De makers aanvaarden geen aansprakelijkheid voor het gebruik van de informatie of gegenereerde brieven. Dit is geen juridisch advies — raadpleeg bij twijfel het Juridisch Loket (0800-8020) of een jurist.</p>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Mobiele navigatie">
+    <div class="bottom-nav-inner">
+      <a href="index.html" class="bottom-nav-item">
+        <img src="img/logo.svg" class="bottom-nav-logo" alt="">
+        <span>Home</span>
+      </a>
+      <a href="informatie.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon">📚</span>
+        <span>Info</span>
+      </a>
+      <a href="beslisboom.html" class="bottom-nav-item bottom-nav-primary">
+        <span class="bottom-nav-icon">🌿</span>
+        <span>Stappenplan</span>
+      </a>
+      <a href="generator.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon">✉️</span>
+        <span>Brief</span>
+      </a>
+      <a href="contact.html" class="bottom-nav-item">
+        <span class="bottom-nav-icon">👥</span>
+        <span>Contact</span>
+      </a>
+    </div>
+  </nav>
+  <script src="js/main.js"></script>
+  <script src="js/beslisboom.js"></script>
+</body>
+</html>
